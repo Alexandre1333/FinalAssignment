@@ -1,0 +1,32 @@
+﻿<Window x:Class="Exercise_4.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Color Chooser" Height="200" Width="350">
+
+    <StackPanel Margin="20">
+
+        <StackPanel Orientation="Horizontal" Margin="0,0,0,15">
+            <TextBlock Text="Foreground color: " 
+                       FontWeight="Bold" 
+                       VerticalAlignment="Center" 
+                       Margin="0,0,10,0"/>
+
+            <RadioButton Content="Red" GroupName="ForegroundGroup" Margin="5,0"/>
+            <RadioButton Content="Blue" GroupName="ForegroundGroup" Margin="5,0" />
+            <RadioButton Content="Green" GroupName="ForegroundGroup" Margin="5,0" Checked="RadioButton_Checked"/>
+        </StackPanel>
+
+        <Separator/>
+
+        <StackPanel Orientation="Horizontal" Margin="0,15,0,0">
+            <TextBlock Text="Background Color: " 
+                       FontWeight="Bold" 
+                       VerticalAlignment="Center" 
+                       Margin="0,0,10,0"/>
+
+            <RadioButton Content="Red" GroupName="BackgroundGroup" Margin="5,0"/>
+            <RadioButton Content="Blue" GroupName="BackgroundGroup" Margin="5,0"/>
+            <RadioButton Content="Green" GroupName="BackgroundGroup" Margin="5,0" />
+        </StackPanel>
+    </StackPanel>
+</Window>
